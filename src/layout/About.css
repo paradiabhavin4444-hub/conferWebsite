@@ -1,0 +1,163 @@
+.about-section{
+    background:#1b1e4b;
+    padding:100px 0;
+    position:relative;
+    overflow:hidden;
+}
+
+/* small pink heading */
+.small-title{
+    color:#ff4fd8;
+    font-size:14px;
+    letter-spacing:2px;
+    font-weight:700;
+    text-transform:uppercase;
+}
+
+
+.about-heading{
+    font-size:40px;
+    font-weight:900;
+    margin:20px 0;
+    line-height:1.2;
+    color:#fff;
+}
+
+
+.about-text{
+    color:#cfcfe7;
+    line-height:1.8;
+    max-width:520px;
+}
+
+.about-section .btn2{
+    margin-top:25px;
+}
+
+
+.shape-image{
+    position:relative;
+    width:100%;
+    max-width:420px;
+    margin:auto;
+    clip-path: polygon(50% 0%, 100% 100%, 0% 100%);
+    overflow:hidden;
+}
+
+.shape-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+
+.shape-image::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,0.6));
+}
+
+
+
+.countdown-wrapper{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    margin-top:90px;
+    flex-wrap:wrap;
+}
+
+.count-box{
+    border:1px solid rgba(255,255,255,0.2);
+    width:150px;
+    height:140px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    transition:0.3s;
+}
+
+.count-box:hover{
+    background:rgba(255,255,255,0.05);
+    transform:translateY(-5px);
+}
+
+.count-box h3{
+    font-size:48px;
+    font-weight:800;
+    margin:0;
+}
+
+.count-box span{
+    color:#bdbddd;
+    font-size:14px;
+    margin-top:5px;
+}
+
+
+@media(max-width:992px){
+
+    .about-heading{
+        font-size:34px;
+        text-align:center;
+    }
+
+    .about-text{
+        text-align:center;
+        margin:auto;
+    }
+
+    .small-title{
+        display:block;
+        text-align:center;
+    }
+
+    .shape-image{
+        margin-top:40px;
+        max-width:320px;
+    }
+
+    .count-box{
+        width:120px;
+        height:120px;
+    }
+
+    .count-box h3{
+        font-size:36px;
+    }
+}
+
+@media(max-width:576px){
+
+    .about-section{
+        padding:70px 0;
+    }
+
+    .about-heading{
+        font-size:26px;
+    }
+
+    .countdown-wrapper{
+        gap:15px;
+    }
+
+    .count-box{
+        width:100px;
+        height:100px;
+    }
+
+    .count-box h3{
+        font-size:28px;
+    }
+}
+
+
+
+
+
+
+
